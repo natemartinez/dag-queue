@@ -1,0 +1,126 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.canvas {
+  width: 100%;
+  height: auto;
+  max-height: 420px;
+  overflow: visible;
+}
+
+.edge {
+  fill: none;
+  stroke: #33475c;
+  stroke-width: 1.5;
+  stroke-dasharray: 4 4;
+}
+
+.arrowHead {
+  fill: #33475c;
+}
+
+.node {
+  cursor: pointer;
+}
+
+.node rect {
+  stroke: #2a3a4c;
+  stroke-width: 1.5;
+  transition: stroke 120ms ease, filter 120ms ease;
+}
+
+.node:hover rect {
+  filter: brightness(1.18);
+}
+
+.nodeLabel {
+  fill: var(--text);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.nodeMeta {
+  fill: rgba(230, 237, 245, 0.72);
+  font-size: 11px;
+  text-transform: capitalize;
+}
+
+.attempts {
+  fill: rgba(230, 237, 245, 0.6);
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+}
+
+.selected rect {
+  stroke: var(--accent);
+  stroke-width: 2.5;
+}
+
+.pending rect {
+  fill: #17212c;
+  stroke: #33475c;
+}
+
+.ready rect {
+  fill: rgba(63, 140, 255, 0.16);
+  stroke: rgba(63, 140, 255, 0.65);
+}
+
+.running rect {
+  fill: rgba(245, 185, 66, 0.16);
+  stroke: rgba(245, 185, 66, 0.7);
+}
+
+.succeeded rect {
+  fill: rgba(62, 207, 142, 0.16);
+  stroke: rgba(62, 207, 142, 0.7);
+}
+
+.failed rect {
+  fill: rgba(255, 93, 108, 0.18);
+  stroke: rgba(255, 93, 108, 0.75);
+}
+
+.retrying rect {
+  fill: rgba(196, 125, 255, 0.18);
+  stroke: rgba(196, 125, 255, 0.7);
+}
+
+.dead_letter rect {
+  fill: rgba(255, 47, 79, 0.22);
+  stroke: rgba(255, 47, 79, 0.85);
+}
+
+.detail {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: var(--panel-2);
+  font-size: 12px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  min-height: 42px;
+  align-items: center;
+}
+
+.detail strong {
+  color: var(--text);
+  font-size: 13px;
+}
+
+.empty {
+  display: grid;
+  place-items: center;
+  min-height: 240px;
+  border: 1px dashed var(--border);
+  border-radius: 12px;
+  color: var(--muted);
+  font-size: 13px;
+}
