@@ -1,4 +1,4 @@
-# DAG Queue — Project 1 (Frontend Scaffold)
+# DAG Queue
 
 A deliberately incomplete, runnable slice of a distributed DAG job-queue dashboard.
 
