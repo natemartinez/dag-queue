@@ -32,3 +32,7 @@ VITE_TELEMETRY_MODE=sse npm run dev
 ```
 
 `vite.config.ts` proxies `/api` and `/stream` to `http://127.0.0.1:8000`, which is where Project 2's FastAPI service should listen.
+
+## License
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE).
